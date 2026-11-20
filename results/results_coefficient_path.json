@@ -1,0 +1,26 @@
+{
+  "spec_1_probit_mfx": {
+    "coef": 0.2888802283006727,
+    "p": 9.127758946724467e-72
+  },
+  "spec_2_lpm_noinfo": {
+    "coef": 0.3245131475254644,
+    "p": 1.2397367595317494e-24
+  },
+  "spec_3_lpm_info": {
+    "coef": 0.32434006096567575,
+    "p": 1.6749471507033827e-24
+  },
+  "spec_4_iv2sls": {
+    "coef": 0.6237413950028802,
+    "p": 0.00027451705045198043
+  },
+  "spec_5_bcdjk_struct": {
+    "coef": 0.0,
+    "p": null
+  },
+  "first_stage_F_manual": 162.3341771591996,
+  "first_stage_F_cluster_robust": 18.44944631347839,
+  "n_households": 10087,
+  "n_villages": 49
+}

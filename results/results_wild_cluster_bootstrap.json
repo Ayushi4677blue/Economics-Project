@@ -1,0 +1,10 @@
+{
+  "coefficient": 0.3243400609656754,
+  "t_statistic": 10.351018487953887,
+  "p_value_bootstrap": 0.0,
+  "ci_lower_95": 0.25958161895122406,
+  "ci_upper_95": 0.38909850298012677,
+  "p_value_cluster": 1.6749471507033827e-24,
+  "n_bootstrap": 999,
+  "n_clusters": 49
+}

@@ -1,0 +1,12 @@
+{
+  "instrument": "z_asset_2nd (mean asset index, intransitive 2nd-order contacts)",
+  "first_stage_f": 162.3341771591996,
+  "stock_yogo_threshold": 16.38,
+  "instruments_strong": true,
+  "wealth_homophily_r": 0.2743963643869033,
+  "hansen_j": "unavailable (just-identified)",
+  "iv_coef": 0.6237413950028059,
+  "iv_pval": 0.00027451705045177617,
+  "lpm_coef": 0.32434006096567575,
+  "iv_exceeds_ols": true
+}
