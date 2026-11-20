@@ -1,9 +1,9 @@
-Scripts used alongside the notebooks. They read the BCDJK files and the checkpoint CSVs the main notebook writes.
+# src
 
-- rebuild_checkpoints.py: rebuilds the checkpoint CSVs from the raw village files
-- sample43.py: builds the 43-village sample for the robustness check
-- run_placebo_real.py: placebo run on the real network
-- placebo_nonneighbours.py: placebo test using non-neighbours as the peer group
-- verify_results.py: recomputes the headline numbers and compares them with the saved results
+Standalone scripts. Each takes the data folder and an output path as arguments.
 
-Run from the repo root. Paths at the top of each script point to the Drive folder; change them to your own.
+- `verify_results.py`: re-estimates the headline coefficients from the raw data and checks them against the expected values. Writes a JSON of checks and a household-level regression sample.
+- `sample43.py`: re-estimates the main LPM on the 43-village subset and writes `results_43village_robustness.json`.
+- `rebuild_checkpoints.py`: rebuilds the intermediate checkpoint CSVs (network measures, exposure, master IV table) from the raw files.
+- `run_placebo_real.py`: runs the placebo test on the real data and writes the main coefficient and the placebo distribution summary to JSON.
+- `placebo_nonneighbours.py`: functions for the placebo exposure, which uses non-neighbours instead of neighbours.
