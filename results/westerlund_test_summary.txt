@@ -1,0 +1,129 @@
+WESTERLUND (2007) PANEL COINTEGRATION TEST
+Sample: 2002-2023 | 29 countries | 22 years
+Constant: YES | Trend: NO
+Lags: 1 | Leads: 0
+Bootstrap replications: 999
+Bootstrap seed: fixed by model
+
+
+========================================
+MODEL: RE 
+Countries: 29 
+Observations: 638 
+Regressors: ln_re_pc, ln_gdp_pc, ln_pop, goveff 
+========================================
+
+FULL TEST SUMMARY:
+
+======================================================================
+Westerlund (2007) Panel Cointegration Test Summary
+======================================================================
+Units: 29 | Average time periods: 22.00
+Deterministic terms: constant 
+Lag/lead selection: AIC 
+
+ Statistic   Value Z_score P_val_asymp P_val_boot
+        Gt  -2.741  -1.667   4.779e-02      0.012
+        Ga  -1.430   8.101   1.000e+00      1.000
+        Pt -16.014  -4.103   2.037e-05      0.001
+        Pa  -1.618   5.460   1.000e+00      0.867
+
+Mean Group Estimates:
+$mg_alpha
+[1] -1.069132
+
+$se_mg_alpha
+[1] 0.1090199
+
+$mg_betas
+  ln_re_pc  ln_gdp_pc     ln_pop     goveff 
+ 0.3759267 -2.6167156  5.1445109 -0.1488517 
+
+$se_mg_betas
+ ln_re_pc ln_gdp_pc    ln_pop    goveff 
+0.2714104 1.7955940 3.0911344 0.3527584 
+
+
+Bootstrap p-values:
+$Gt
+[1] 0.012
+
+$Ga
+[1] 1
+
+$Pt
+[1] 0.001
+
+$Pa
+[1] 0.867
+
+
+Result object fields:
+ [1] "test_stats"              "z_scores"               
+ [3] "p_values"                "boot_pvals"             
+ [5] "bootstrap_distributions" "unit_data"              
+ [7] "indiv_data"              "mean_group"             
+ [9] "settings"                "metadata"               
+[11] "mg_results"              "mg_tables"              
+[13] "indiv_reg"              
+
+========================================
+MODEL: NRE 
+Countries: 29 
+Observations: 638 
+Regressors: ln_nre_pc, ln_gdp_pc, ln_pop, goveff 
+========================================
+
+FULL TEST SUMMARY:
+
+======================================================================
+Westerlund (2007) Panel Cointegration Test Summary
+======================================================================
+Units: 29 | Average time periods: 22.00
+Deterministic terms: constant 
+Lag/lead selection: AIC 
+
+ Statistic   Value Z_score P_val_asymp P_val_boot
+        Gt  -2.787  -1.928     0.02695      0.009
+        Ga  -1.371   8.143     1.00000      1.000
+        Pt -13.680  -1.948     0.02568      0.005
+        Pa  -1.651   5.437     1.00000      0.908
+
+Mean Group Estimates:
+$mg_alpha
+[1] -1.186869
+
+$se_mg_alpha
+[1] 0.1011578
+
+$mg_betas
+  ln_nre_pc   ln_gdp_pc      ln_pop      goveff 
+-0.02056707 -0.82704156  3.93185483 -0.49955041 
+
+$se_mg_betas
+ln_nre_pc ln_gdp_pc    ln_pop    goveff 
+0.6816399 0.7018470 2.0801889 0.4265061 
+
+
+Bootstrap p-values:
+$Gt
+[1] 0.009
+
+$Ga
+[1] 1
+
+$Pt
+[1] 0.005
+
+$Pa
+[1] 0.908
+
+
+Result object fields:
+ [1] "test_stats"              "z_scores"               
+ [3] "p_values"                "boot_pvals"             
+ [5] "bootstrap_distributions" "unit_data"              
+ [7] "indiv_data"              "mean_group"             
+ [9] "settings"                "metadata"               
+[11] "mg_results"              "mg_tables"              
+[13] "indiv_reg"              
