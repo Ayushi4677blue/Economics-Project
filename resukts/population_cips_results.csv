@@ -1,7 +1,0 @@
-"test","CIPS","p_value","countries","observations","average_T"
-"Level drift, 1 lag",-1.89897413674471,0.1,29,638,22
-"Level drift, 2 lags",-1.00610524922854,0.1,29,638,22
-"Level trend, 1 lag",-1.97013018996467,0.1,29,638,22
-"Level trend, 2 lags",-0.884511573120332,0.1,29,638,22
-"First difference, 1 lag",-1.61021011482296,0.1,29,609,21
-"First difference, 2 lags",-0.859602272779806,0.1,29,609,21

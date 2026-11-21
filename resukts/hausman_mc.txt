@@ -1,7 +1,0 @@
-Hausman size at N=30, T=25: 24/100 = 24.0%
-MC 95% CI: 15.6%–32.4%
-Attempted: 100
-Failed: 0
-Undefined statistics: 0
-Non-PSD covariance differences: 0
-Rejection rate over all attempts: 24.0%
