@@ -1,0 +1,4 @@
+spec,NRE coef,NRE p_wild,RE coef,RE p_wild,G
+"baseline (ln_pop, I(2))",0.3305,0.1391,0.0436,0.3283,18
+headline: drop population,0.0941,0.7227,0.1504,0.0581,18
+alt: population growth,0.044,0.8859,0.1566,0.049,18

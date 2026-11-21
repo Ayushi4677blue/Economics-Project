@@ -1,0 +1,3 @@
+variable,estimate,ci_lo,ci_hi,level
+ln_re_pc,0.0589,-0.0329,0.1162,0.95
+ln_nre_pc,0.1339,-0.3414,0.4508,0.95
